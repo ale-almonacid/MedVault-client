@@ -27,7 +27,7 @@ function HomePage() {
       <header className="flex flex-row gap-40">
         <div className="flex flex-col gap-2">
         <h1 className="heading-h1 text-slate-900">Welcome back</h1>
-        <p className="text-muted-foreground">All health records are encrypted in your browser before they are saved. Only you and authorized delegates can view them.</p>
+        <p className="text-muted-foreground">All your family's health records in one place. Only you and the people you share them with can see them.</p>
 
         </div>
         <CreateMedicalProfileModal></CreateMedicalProfileModal>
